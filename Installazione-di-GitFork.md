@@ -3,8 +3,10 @@ Per i più temerari lascio anche il sito di [GitWindows](https://gitforwindows.o
 
 ### Passaggi (cliccate per ingrandire)
 1. Scaricare, installare e avviare [GitFork](https://git-fork.com/).
+
 2. Inserire il percorso di default per i repository (**gli altri dati sono facoltativi**)
   <img src="https://user-images.githubusercontent.com/106427269/206873229-07e99efb-57a6-40bd-b7bf-b82bc3697bf1.JPG" width=60% height=60%>
+
 3. Cliccare su File > Accounts
   <img src="https://user-images.githubusercontent.com/106427269/206873243-c17040dc-4c06-4fd4-8efd-c3359bf0b911.jpg" width=70% height=70%>
 
