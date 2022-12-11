@@ -1,4 +1,4 @@
-Per scaricare le ultime modifiche fatte al progetto seguite leseguenti azioni.
+Per scaricare le ultime modifiche fatte al progetto eseguite queste azioni.
 ### Passaggi (cliccate per ingrandire)
 1. Cliccate su Fetch per verificare se effettivamente sono presenti degli aggiornamenti
   <img src="https://user-images.githubusercontent.com/106427269/206874053-880ddc66-2ee7-449d-8331-7e08380f07b3.JPG" width=70% height=70%>
