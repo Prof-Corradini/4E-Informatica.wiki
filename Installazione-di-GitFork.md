@@ -1,6 +1,3 @@
-Il consiglio, soprattutto all'inizio, è di utilizzare un GitClient che vi permette di gestire queste dinamiche visualmente, per questo motivo vi mostrerò come installare GitFork e come utilizzare le funzioni di base. 
-Per i più temerari lascio anche il sito di [Git](https://gitforwindows.org/), l'originale, i comandi vengono eseguiti in [bash](https://it.wikipedia.org/wiki/Bash) che è l'attuale linguaggio utilizzato nel terminale Linux.
-
 ### Passaggi (cliccate per ingrandire)
 1. Scaricare, installare e avviare [GitFork](https://git-fork.com/).
 
